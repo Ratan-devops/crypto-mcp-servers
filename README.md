@@ -73,6 +73,7 @@ These hosted servers answered an MCP `initialize` request with no credentials. T
 |---|---|---|
 | [Aave](https://aave.com/blog/introducing-aave-mcp-server) | `https://mcp.aave.com` | Aave markets, positions, health factors, unsigned txs |
 | [Blockscout](https://github.com/blockscout/mcp-server) | `https://mcp.blockscout.com/mcp` | EVM explorer data across Blockscout chains |
+| [Chain.Love MCP](https://www.chain.love/mcp-gateway) | `https://app.chain.love/mcp` | List supported networks and search for RPC providers, explorers, and other Web3 infrastructure |
 | [CoinGecko](https://docs.coingecko.com/docs/mcp-server) | `https://mcp.api.coingecko.com/mcp` | Prices, markets, trending, GeckoTerminal DEX data |
 | [CoinPaprika](https://github.com/coinpaprika/coinpaprika-mcp) | `https://mcp.coinpaprika.com/streamable-http` | Tickers, exchanges, and OHLCV for 12,000+ coins |
 | [Crypto.com Market Data](https://mcp.crypto.com/docs) | `https://mcp.crypto.com/market-data/mcp` | Crypto.com Exchange tickers, books, and candles |
@@ -167,6 +168,7 @@ These hosted servers answered an MCP `initialize` request with no credentials. T
 | [Bitquery](https://www.bitquery.io/products/bitquery-mcp-server) | DEX trades, holders, and money-flow tracing across 40+ chains | `Official` | `Remote` | `OAuth` | [GitHub](https://github.com/bitquery/mcp) |
 | [Blockscout](https://github.com/blockscout/mcp-server) | Multichain EVM explorer: balances, tokens, NFTs, and contract ABIs | `Official` | `Both` | `Mixed` | [GitHub](https://github.com/blockscout/mcp-server) |
 | [BNB Chain](https://github.com/bnb-chain/bnbchain-mcp) | BNB Chain and EVM reads, preview-then-confirm transfers, Greenfield storage | `Official` | `Local` | `Mixed` | [GitHub](https://github.com/bnb-chain/bnbchain-mcp) |
+| [Chain.Love MCP](https://www.chain.love/mcp-gateway) | Find Web3 infrastructure providers by network and category, with optional credentials for private downstream MCP tools | `Official` | `Remote` | `Mixed` | [Docs](https://chain-love.gitbook.io/mcp-module) |
 | [Chainstack](https://chainstack.com/mcp/) | Node deployment and management plus live RPC on 70+ chains | `Official` | `Remote` | `Mixed` | [Docs](https://chainstack.com/mcp/) |
 | [Dune](https://docs.dune.com/docs/agents/mcp) | Find tables, run DuneSQL, and build charts and dashboards | `Official` | `Remote` | `Mixed` | [Docs](https://docs.dune.com/docs/agents/mcp) |
 | [Etherscan](https://docs.etherscan.io/ai/mcp) | Transactions, balances, and contracts on 60+ EVM chains, with a keyless server | `Official` | `Remote` | `Mixed` | [Docs](https://docs.etherscan.io/ai/mcp) |
